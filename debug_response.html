@@ -1,0 +1,1532 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head >
+    <title>Digital Archives of the Newburyport Public Library :: </title>
+    
+    <meta name="key" content="Newspapers, USA News, Archive, News, Advantage, Advantage Archive, Archive Management System" />
+    <meta name="title" content="" />
+    <meta name="description" content="" />
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="author" content="">
+    <meta property="fb:app_id" content="1685662201645338" />
+    <meta property="og:url" content="https://newburyport.advantage-preservation.com" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Digital Archives of the Newburyport Public Library" />
+    <meta property="og:description" content="" />
+    <meta property="og:image" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:title" content="Digital Archives of the Newburyport Public Library" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:image" />
+    <meta name="twitter:image:width" content="1200" />
+    <meta name="twitter:image:height" content="630" />
+    <meta name="twitter:description" content="">
+    <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+    <link href="/Content/DesignV2/css/modern-businessWhiteBG.css" rel="stylesheet">
+
+    
+
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+
+    
+
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        .slider {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 10px;
+            background: #0f4880;
+            outline: none;
+            -webkit-transition: .2s;
+            transition: opacity .2s;
+        }
+
+        .bright_contrestfixed {
+            width: 40px;
+            /*height: 90px;*/
+            height: 100px;
+            position: fixed !important;
+            /*z-index: 9999;*/
+            z-index: 9999999;
+            right: 0;
+            /*top: calc(50% - 45px);*/
+            top: calc(30% - 45px);
+            background: #d9f3ff;
+            display: flex;
+            border-radius: 5px 0 0 5px;
+            margin: 0;
+            box-shadow: 0 0 3px rgba(0, 0, 0, 0.15);
+            cursor: pointer;
+            transition: all linear 0.5s;
+        }
+
+        .brigt_contrast_icon {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            display: flex;
+            width: 100%;
+        }
+
+            .brigt_contrast_icon ul {
+                padding: 0;
+                margin: 0;
+                list-style: none;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                flex-direction: column;
+                width: 100%;
+            }
+
+                .brigt_contrast_icon ul li {
+                    padding: 0;
+                    margin: 0;
+                }
+
+        .briness_conbox {
+            background: #fff;
+            /*border: 3px solid #f5f5f5;*/
+            border: 3px solid #337ab7;
+            /*width: 340px;*/
+            width: 400px;
+            /*height: 200px;*/
+            height: 220px;
+            position: fixed;
+            /*top: 50%;*/
+            top: 30%;
+            right: 0;
+            z-index: 100;
+            /*margin-right: -375px;*/
+            margin-right: -400px;
+            margin-top: -100px;
+            padding: 15px;
+            transition: all linear 0.5s;
+        }
+
+        .bright_contrastclose {
+            width: 20px;
+            height: 20px;
+            position: absolute;
+            /*right: 3px;*/
+            right: 12px;
+            top: 7px;
+        }
+
+            .bright_contrastclose a {
+                color: #ff0000;
+                text-decoration: none;
+                /*font-size: 19px;*/
+                font-size: 25px;
+            }
+
+        .briness_conbox h3 {
+            padding: 0 0 15px 0;
+            margin: 0;
+            /*font-size: 120%;*/
+            font-size: 128%;
+            color: #0f4880;
+            text-transform: capitalize;
+            font-weight: 800;
+        }
+
+        .brightness_title {
+            padding: 0 0 8px 0;
+            margin: 0;
+            /*font-size: 80%;*/
+            font-size: 100%;
+            color: #555555;
+            text-transform: capitalize;
+            font-weight: 400;
+        }
+
+        .brightness_conslider {
+            position: relative;
+            padding: 0;
+            margin: 0 0 15px 0;
+        }
+
+        .briness_conbox.openbrightToggle {
+            margin-right: 0;
+            transition: all linear 0.5s;
+            z-index: 9999999;
+        }
+
+        .bright_contrestfixed.active {
+            /*margin-right: 340px;*/
+            margin-right: 400px;
+            transition: all linear 0.5s;
+        }
+    </style>
+
+        <!--Google Analytics Script for GA4 property-->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-5VX99NSG3Z"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'G-5VX99NSG3Z');
+        </script>
+</head>
+<body>
+
+    <script>
+
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            //js.src = "//connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v2.5&appId=513666138681072";
+            js.src = "//connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v2.5&appId=1685662201645338";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+
+    </script>
+        <!--Google Analytics Script-->
+        <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date(); a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+        ga('create', 'G-5VX99NSG3Z', 'auto');
+        ga('send', 'pageview');
+
+        </script>
+    <!--customWrapper start -->
+    <div id="contentDiv">
+        
+
+
+
+
+
+
+		
+        
+    
+<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+    <div class="container">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header">
+            <button class="toggle-btn"><i class="fa fa-search" aria-hidden="true"></i></button>
+            <button type="button" class="navbar-toggle" data-toggle="collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+                <a class="navbar-brand" href="https://newburyport.advantage-preservation.com" data-toggle="tooltip" data-placement="bottom" data-html="true" title="<span style='white-space:nowrap;'>Home</span>"><img src="/Content/assets/ResizeSmallLogo/Newbur Header5823081b9596414aa63ead18804cda70.png" alt="https://newburyport.advantage-preservation.com" class="img-responsive" /></a>
+
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse mob_nav" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav navbar-right">
+                <li>
+                    <a href="https://newburyport.advantage-preservation.com/"><i class="fa fa-home" aria-hidden="true" data-toggle="tooltip" data-placement="bottom" title="Home"></i> Home </a>
+                </li>
+                <li>
+                    <a target="_blank" href="https://resources.advantagearchives.com/home/">
+                        <i class="fa fa-book" aria-hidden="true" data-toggle="tooltip" data-placement="bottom" title="Tips, Tutorials, & More"></i> Resources
+                    </a>
+                </li>
+                <li>
+
+                    <a href="https://newburyport.advantage-preservation.com/advancesearch"><i class="fa fa-search" aria-hidden="true" data-toggle="tooltip" data-html="true" data-placement="bottom" title="Advanced Search Tools"></i> Advanced Search</a>
+                </li>
+                
+                <li>
+                    <a href="https://newburyport.advantage-preservation.com/contactus"><i class="fa fa-envelope" aria-hidden="true" data-toggle="tooltip" data-placement="bottom" title="Contact Advantage Preservation"></i> Contact us </a>
+                </li>
+				<li>
+                    <a target="_blank" href="https://directory.historyarchives.online/sitedirectory">
+                        <i class="fa fa-book" aria-hidden="true" data-toggle="tooltip" data-placement="bottom" title="Directory of Archives"></i> Directory
+                    </a>
+                </li>
+                
+                
+            </ul>
+        </div>
+        <!-- /.navbar-collapse -->
+		
+    <!-- /.container -->
+</nav>
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+
+
+
+
+
+
+    
+<div class="section-body">
+    <div id="innerMbdy" class="inner-main-body">
+        <div class="container">
+            <div class="row" style="margin-top: 37px;">
+<form action="/search" id="frmSearchResultIndex" method="post"><input id="SolrFileQueryOne" name="SolrFileQueryOne" type="hidden" value="" /><input id="SolrFileQueryTwo" name="SolrFileQueryTwo" type="hidden" value="" /><input id="SolrFileQueryThree" name="SolrFileQueryThree" type="hidden" value="" /><input id="SolrFileQueryFour" name="SolrFileQueryFour" type="hidden" value="" />                        <input type="hidden" id="hdnCYear" />
+                            <input type="hidden" value="https://newburyport.advantage-preservation.com/advancesearch?i=f&amp;d=01/01/1924-01/31/1924&amp;e=michael cashman&amp;m=between&amp;ord=e1&amp;bcn=1" id="hdnAdvanceSearchlink" />
+                        <!-- left pannel start -->
+                        <div class="col-sm-12 col-md-3 col-lg-3">
+                            <div class="left-group">
+                                <ul>
+                                    <li id="SearchBoxLi" class="lft-head">
+
+
+
+<p class="gray-heading hidden">
+    <i class="fa fa-search" aria-hidden="true"></i>
+    Search
+    <i class="fa fa-info-circle hoverLinkTooltip pull-right" aria-hidden="true"></i>
+</p>
+<div class="search-block hidden">
+    <div class="searchFldRow">
+        <div class="searchIcon">
+            <i class="fa fa-search" aria-hidden="true"></i>
+        </div>
+        <input aria-hidden="true" autocomplete="off" class="inputTooltip" data-html="true" data-original-title="Search for pages that contain all of these words or phrases. Example:  A search for &lt;i> Iceberg Sinks Titanic &lt;/i>  will return results that contain &lt;i>Iceberg &lt;/i> AND &lt;i>Sinks &lt;/i> AND &lt;i>Titanic&lt;/i> anywhere on the page." data-placement="right" data-toggle="tooltip" id="AdvanceSearch_Withallofthewords_new" maxlength="100" name="AdvanceSearch.Withallofthewords" onkeypress="LeftAdvanceSearchPostOnKeyPress(event);" placeholder="All of these words" type="text" value="" />
+        
+        <div class="clear-tooltip">
+            <span class="searchCancelBtn" onclick="ClearTextbox('AdvanceSearch_Withallofthewords_new')"><i class="fa fa-times-circle-o" aria-hidden="true" data-toggle="tooltip" data-placement="right" title="clear"></i></span>
+            
+        </div>
+    </div>
+    <div class="searchFldRow">
+        <div class="searchIcon">
+            <i class="fa fa-search" aria-hidden="true"></i>
+        </div>
+        <input aria-hidden="true" autocomplete="off" class="inputTooltip" data-html="true" data-original-title="Search for pages that contain all of these words or phrases. Example:  A search for &lt;i> Iceberg Sinks Titanic &lt;/i>  will return results that contain &lt;i>Iceberg &lt;/i> AND &lt;i>Sinks &lt;/i> AND &lt;i>Titanic&lt;/i> anywhere on the page." data-placement="right" data-toggle="tooltip" id="AdvanceSearch_Withtheexactphrase" maxlength="100" name="AdvanceSearch.Withtheexactphrase" onkeypress="LeftAdvanceSearchPostOnKeyPress(event);" placeholder="Exact word or phrase" type="text" value="michael cashman" />
+
+        
+        <div class="clear-tooltip">
+            <span class="searchCancelBtn" onclick="ClearTextbox('AdvanceSearch_Withtheexactphrase')"><i class="fa fa-times-circle-o" aria-hidden="true" data-placement="right" data-toggle="tooltip" title="Clear"></i></span>
+            
+            
+        </div>
+    </div>
+    <div class="searchFldRow">
+        <div class="searchIcon">
+            <i class="fa fa-search" aria-hidden="true"></i>
+        </div>
+        <input aria-hidden="true" autocomplete="off" class="inputTooltip" data-html="true" data-original-title="Search for pages that can contain any of these words or phrases. Example: I want to find results for &lt;i> John Smith &lt;/i>, I might expand my search to include &lt;i> John &lt;/i> OR &lt;i> Johnny &lt;/i> OR&lt;i> Johnathon&lt;/i>" data-placement="right" data-toggle="tooltip" id="AdvanceSearch_Withatleastoneofthewords" maxlength="100" name="AdvanceSearch.Withatleastoneofthewords" onkeypress="LeftAdvanceSearchPostOnKeyPress(event);" placeholder="Any Of these words" type="text" value="" />
+
+
+        
+        <div class="clear-tooltip">
+            <span class="searchCancelBtn" onclick="ClearTextbox('AdvanceSearch_Withatleastoneofthewords')"><i class="fa fa-times-circle-o" aria-hidden="true" data-placement="right" data-toggle="tooltip" title="Clear"></i></span>
+            
+        </div>
+        
+
+    </div>
+    <div class="searchFldRow">
+        <div class="searchIcon">
+            <i class="fa fa-search" aria-hidden="true"></i>
+        </div>
+        <input aria-hidden="true" autocomplete="off" class="inputTooltip" data-html="true" data-original-title=" Search for pages that do not contain these words.  Example: if you are looking for the 16th president &lt;i> Lincoln &lt;/i> exclude words like &lt;i>Memorial&lt;/i> and &lt;i>Logs &lt;/i>to eliminate &lt;i> Lincoln Memorial &amp; Lincoln Logs&lt;/i>" data-placement="right" data-toggle="tooltip" id="AdvanceSearch_Withoutthewords" maxlength="100" name="AdvanceSearch.Withoutthewords" onkeypress="LeftAdvanceSearchPostOnKeyPress(event);" placeholder="None of these words" type="text" value="" />
+
+
+        
+        <div class="clear-tooltip">
+            <span class="searchCancelBtn" onclick="ClearTextbox('AdvanceSearch_Withoutthewords')"><i class="fa fa-times-circle-o" aria-hidden="true" data-placement="right" data-toggle="tooltip" data-html="true" title="<span class='spnClearTooltip'>Clear</span>"></i></span>
+            
+        </div>
+        
+        
+
+    </div>
+    <div class="row">
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+            <p class="left-align retainSearch"><input id="RetainSearch" name="RetainSearch" type="checkbox" value="true" /><input name="RetainSearch" type="hidden" value="false" /> Retain Filters</p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 text-right">
+            <input type="button" onclick="LeftAdvanceSearchPost()" class="btn btn-default btncolor btnWidth" value="Search">
+            <div class="searchBtnIcon">
+                <i class="fa fa-search" aria-hidden="true"></i>
+            </div>
+        </div>
+    </div>
+    <div class="left-align startOverFld  hidden">
+        <div class="clear-tooltip wraprelative">
+            <span class="searchStartOverBtn" onclick="ClearAllRefinement()">
+                <i class="fa fa-times-circle-o" aria-hidden="true" data-html="true" data-toggle="tooltip" data-placement="bottom" title="Clear Search Term"></i>
+            </span>
+            
+        </div>
+        <label>Start Over</label>
+    </div>
+
+
+
+    
+    <div class="row section-advance-search">
+
+        
+    </div>
+</div>
+
+<input id="searchModels_ResultPerPage" name="searchModels.ResultPerPage" type="hidden" value="10" />
+<input id="returnSerp" name="returnSerp" type="hidden" value="/search?i=f&amp;d=01/01/1924-01/31/1924&amp;e=michael cashman&amp;m=between&amp;ord=e1&amp;bcn=1" />
+<input id="searchModels_Url" name="searchModels.Url" type="hidden" value="https://newburyport.advantage-preservation.com/search?i=f&amp;d=01%2F01%2F1924-01%2F31%2F1924&amp;e=michael+cashman&amp;m=between&amp;ord=e1&amp;bcn=1" />
+<input id="searchModels_page" name="searchModels.page" type="hidden" value="0" />
+<input id="Skip" name="Skip" type="hidden" value="0" />
+<input id="AdvanceSearch_Withallofthewords" name="AdvanceSearch.Withallofthewords" type="hidden" value="" />
+
+<input id="Location_CountryId" name="Location.CountryId" type="hidden" value="" />
+<input id="Location_StateId" name="Location.StateId" type="hidden" value="2071" />
+
+
+
+<input id="Date_StartMonth" name="Date.StartMonth" type="hidden" value="01" />
+<input id="Date_StartDay" name="Date.StartDay" type="hidden" value="01" />
+<input id="Date_EndMonth" name="Date.EndMonth" type="hidden" value="01" />
+<input id="Date_EndDay" name="Date.EndDay" type="hidden" value="31" />
+<input id="AdvanceSearch_DateFrom" name="AdvanceSearch.DateFrom" type="hidden" value="01/01/1924" />
+<input id="AdvanceSearch_DateTo" name="AdvanceSearch.DateTo" type="hidden" value="01/31/1924" />
+<input id="FirstResultDate" name="FirstResultDate" type="hidden" value="01-21-1924" />
+<input id="LeftNavSearchMode" name="LeftNavSearchMode" type="hidden" value="between" />
+<input type="hidden" id="LastName" />
+<input type="hidden" id="FirstName" />
+<input type="hidden" value="1843,1844,1845,1846,1847,1848,1849,1850,1851,1855,1856,1857,1858,1859,1860,1861,1864,1865,1862,1866,1867,1868,1869,1870,1871,1872,1873,1876,1875,1874,1877,1878,1879,1880,1881,1882,1883,1884,1885,1886,1887,1888,1890,1889,1891,1892,1893,1894,1895,1896,1897,1898,1900,1899,1901,1902,1903,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1953,1952,1954,1955,1956,1957,1958,1959,1960,1961,1962,1799,1809,1810,1808,1811,1807,1806,1805,1804,1803,1820,1821,1818,1819,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1834,1837,1836,1835,1838,1839,1840,1841,1842,1852,1853,1854,1863,1797,1798,1800,1801,1802,1812,1813,1814,1815,1816,1817,1775,1776,1777,1773,1774,1786,1787,1791,1793,1794,1784,1785,1795,1796,1783,1921,1922,1923,1924,1925,1926,1927,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1940,1941,1943,1944,1945,1946,1947,1948,1949,1950,1951,1963,1788,1789,1790,1792" id="startdata" />
+<input type="hidden" value="1843,1844,1845,1846,1847,1848,1849,1850,1851,1855,1856,1857,1858,1859,1860,1861,1864,1865,1862,1866,1867,1868,1869,1870,1871,1872,1873,1876,1875,1874,1877,1878,1879,1880,1881,1882,1883,1884,1885,1886,1887,1888,1890,1889,1891,1892,1893,1894,1895,1896,1897,1898,1900,1899,1901,1902,1903,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1953,1952,1954,1955,1956,1957,1958,1959,1960,1961,1962,1799,1809,1810,1808,1811,1807,1806,1805,1804,1803,1820,1821,1818,1819,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1834,1837,1836,1835,1838,1839,1840,1841,1842,1852,1853,1854,1863,1797,1798,1800,1801,1802,1812,1813,1814,1815,1816,1817,1775,1776,1777,1773,1774,1786,1787,1791,1793,1794,1784,1785,1795,1796,1783,1921,1922,1923,1924,1925,1926,1927,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1940,1941,1943,1944,1945,1946,1947,1948,1949,1950,1951,1963,1788,1789,1790,1792" id="enddata" />
+<input type="hidden" value="1963" id="maxDate" />
+<input type="hidden" value="1773" id="minDate" />
+<input type="hidden" id="dtfrom" />
+<input type="hidden" id="dtto" />
+
+
+
+<script src="/Scripts/jquery.js"></script>
+<script src="/Scripts/bootstrap.min.js"></script>
+
+
+
+<script>
+    //$("button.toggle-btn").click(function () {
+    //    alert();
+    //    $(".left-group").toggle("slow");
+    //});
+    $('.inputTooltip').on('focus', function () {
+        $(this).parent().find('.customTooltip').addClass('show');
+    })
+    $('.inputTooltip').on('blur', function () {
+        $(this).parent().find('.customTooltip').removeClass('show');
+    })
+    $('.searchCancelBtn').click(function () {
+        $(this).parent().find('.hoverCloseToolTip').addClass('show');
+    })
+    //$('.searchCancelBtn,.searchStartOverBtn').mouseleave(function () {
+    //    $(this).parent().find('.hoverCloseToolTip').removeClass('show');
+    //})
+    $('.searchStartOverBtn').hover(function () {
+        $(this).parent().find('.downCloseToolTip').addClass('show');
+    })
+    $('.searchStartOverBtn').mouseleave(function () {
+        $(this).parent().find('.downCloseToolTip').removeClass('show');
+    })
+    // added by saronyo on 06-11-2017
+
+</script>
+<script type="text/javascript">
+    function buildadvncedsearchurl() {
+        var domain = window.location.host;
+        var strquerystring = window.location.search;
+        window.location = "http://" + domain + "/advancesearch" + strquerystring;
+    }
+
+    function ClearTextbox(txtBoxID) {
+        var val = $('#' + txtBoxID).val();
+        $('#' + txtBoxID).val('');
+        var firstindex = $("#cont>div:first-child").attr('id').split('_')[1];
+        var lastindex = $("#cont>div:last-child").attr('id').split('_')[1];
+        var secondlastindex = $("#cont").children().eq($("#cont").children().length - 2).attr("id").split("_")[1];
+        if (txtBoxID == "AdvanceSearch_Withallofthewords_new") {
+
+            $.each($("input[id^='txtsearchterm_']"), function () {
+                if ($(this).val() == val) {
+                    var i = $(this).attr('id').split("_")[1];
+                    if ($("#searchtype_" + i).val() == 1) {
+                        if ($("input[id^='txtsearchterm_']").length == 1) {
+                            $("#txtsearchterm_" + i).val('');
+                            $("#searchtype_" + i).val(0);
+                            $("#jointype_" + i).val(0);
+                            return false;
+
+                        }
+                        else {
+                            if (i != firstindex) {
+                                if (i == lastindex) {
+                                    if ($("#cont").children().length > 2) {
+                                        $("#jointype_" + secondlastindex).after('<input type="button" value="Remove" id="btnrmv" onclick="return removelast();" class="btn removefield btn-danger" />');
+
+                                    }
+                                    $("#jointype_" + (secondlastindex)).addClass('hidden');
+                                }
+                            }
+                            else {
+                                if ($("#cont").children().length == 2) {
+                                    $("#btnrmv").remove();
+                                }
+                            }
+                            $("#template_" + i).remove();
+
+                            return false;
+                        }
+                    }
+
+                }
+            });
+
+        }
+        else if (txtBoxID == "AdvanceSearch_Withtheexactphrase") {
+            $.each($("input[id^='txtsearchterm_']"), function () {
+                if ($(this).val() == val) {
+                    var i = $(this).attr('id').split("_")[1];
+                    if ($("#searchtype_" + i).val() == 2) {
+                        if ($("input[id^='txtsearchterm_']").length == 1) {
+                            $("#txtsearchterm_" + i).val('');
+                            $("#searchtype_" + i).val(0);
+                            $("#jointype_" + i).val(0);
+                            return false;
+
+                        }
+                        else {
+                            if (i != firstindex) {
+                                if (i == lastindex) {
+                                    if ($("#cont").children().length > 2) {
+                                        $("#jointype_" + secondlastindex).after('<input type="button" value="Remove" id="btnrmv" onclick="return removelast();" class="btn removefield btn-danger" />');
+
+                                    }
+                                    $("#jointype_" + (secondlastindex)).addClass('hidden');
+                                }
+                            }
+                            else {
+                                if ($("#cont").children().length == 2) {
+                                    $("#btnrmv").remove();
+                                }
+                            }
+                            $("#template_" + i).remove();
+
+                            return false;
+                        }
+                    }
+
+                }
+            });
+        }
+        else if (txtBoxID == "AdvanceSearch_Withatleastoneofthewords") {
+            $.each($("input[id^='txtsearchterm_']"), function () {
+                if ($(this).val() == val) {
+                    var i = $(this).attr('id').split("_")[1];
+                    if ($("#searchtype_" + i).val() == 3) {
+                        if ($("input[id^='txtsearchterm_']").length == 1) {
+                            $("#txtsearchterm_" + i).val('');
+                            $("#searchtype_" + i).val(0);
+                            $("#jointype_" + i).val(0);
+                            return false;
+
+                        }
+                        else {
+                            if (i != firstindex) {
+                                if (i == lastindex) {
+                                    if ($("#cont").children().length > 2) {
+                                        $("#jointype_" + secondlastindex).after('<input type="button" value="Remove" id="btnrmv" onclick="return removelast();" class="btn removefield btn-danger" />');
+
+                                    }
+                                    $("#jointype_" + (secondlastindex)).addClass('hidden');
+                                }
+                            }
+                            else {
+                                if ($("#cont").children().length == 2) {
+                                    $("#btnrmv").remove();
+                                }
+                            }
+                            $("#template_" + i).remove();
+
+                            return false;
+                        }
+                    }
+
+                }
+            });
+        }
+        else if (txtBoxID == "AdvanceSearch_Withoutthewords") {
+            $.each($("input[id^='txtsearchterm_']"), function () {
+                if ($(this).val() == val) {
+                    var i = $(this).attr('id').split("_")[1];
+                    if ($("#searchtype_" + i).val() == 4) {
+                        if ($("input[id^='txtsearchterm_']").length == 1) {
+                            $("#txtsearchterm_" + i).val('');
+                            $("#searchtype_" + i).val(0);
+                            $("#jointype_" + i).val(0);
+                            return false;
+
+                        }
+                        else {
+                            if (i != firstindex) {
+                                if (i == lastindex) {
+                                    if ($("#cont").children().length > 2) {
+                                        $("#jointype_" + secondlastindex).after('<input type="button" value="Remove" id="btnrmv" onclick="return removelast();" class="btn removefield btn-danger" />');
+
+                                    }
+                                    $("#jointype_" + (secondlastindex)).addClass('hidden');
+                                }
+                            }
+                            else {
+                                if ($("#cont").children().length == 2) {
+                                    $("#btnrmv").remove();
+                                }
+                            }
+                            $("#template_" + i).remove();
+
+                            return false;
+                        }
+                    }
+
+                }
+            });
+        }
+
+
+
+    }
+</script>
+<script type="text/javascript">
+    function ClearFilterWithOutPost() {
+
+        $("#AdvanceSearch_Withallofthewords").val("");
+        $("#AdvanceSearch_Withtheexactphrase").val("");
+        $("#AdvanceSearch_Withatleastoneofthewords").val("");
+        $("#AdvanceSearch_Withoutthewords").val("");
+        $("#Location_CountryId").val("");
+        $("#Location_StateId").val("");
+        $("#Location_CityId").val("");
+        $("#Location_PublicationId").val("");
+        $("#dtpstart input").val("");
+        $("#dtpend input").val("");
+        $("#AdvanceSearch_DateFrom").val("");
+        $("#AdvanceSearch_DateTo").val("");
+        $("#BetweenStartYear").val("");
+        $("#BetweenEndYear").val("");
+        $("#Date_StartMonth").val("");
+        $("#Date_StartDay").val("");
+        $("#Date_EndMonth").val("");
+        $("#Date_EndDay").val("");
+        $("#BrowsePublicationName").val('');
+        $("#BrowsePublicationID").val('');
+        $("#BrowseYear").val("");
+        $("#BrowseMonthIndex").val("");
+        $("#BrowseMonth").val("");
+        $("#BrowseMonthQuery").val("");
+        $("#BrowseDay").val("");
+        $("#BrowseDayQuery").val("");
+        $("#txtleftNavFirstName").val('');
+        $("#txtleftNavLastName").val('');
+        $("#FirstName").val('');
+        $("#LastName").val('');
+        $("#LeftNavSearchMode").val('');
+        $("#AdvanceSearch_Withallofthewords_new").val('');
+
+
+        // $("#BrowseCurrentPageNumber").val("1");
+
+    }
+    function ClearFilter() {
+
+        $("#AdvanceSearch_Withallofthewords").val("");
+        $("#AdvanceSearch_Withtheexactphrase").val("");
+        $("#AdvanceSearch_Withatleastoneofthewords").val("");
+        $("#AdvanceSearch_Withoutthewords").val("");
+        $("#Location_CountryId").val("");
+        $("#Location_StateId").val("");
+        $("#Location_CityId").val("");
+        $("#Location_PublicationId").val("");
+        $("#dtpstart input").val("");
+        $("#dtpend input").val("");
+        $("#AdvanceSearch_DateFrom").val("");
+        $("#AdvanceSearch_DateTo").val("");
+        $("#BetweenStartYear").val("");
+        $("#BetweenEndYear").val("");
+        $("#Date_StartMonth").val("");
+        $("#Date_StartDay").val("");
+        $("#Date_EndMonth").val("");
+        $("#Date_EndDay").val("");
+        $("#BrowsePublicationName").val('');
+        $("#BrowsePublicationID").val('');
+        $("#BrowseYear").val("");
+        $("#BrowseMonthIndex").val("");
+        $("#BrowseMonth").val("");
+        $("#BrowseMonthQuery").val("");
+        $("#BrowseDay").val("");
+        $("#BrowseDayQuery").val("");
+        $("#txtleftNavFirstName").val('');
+        $("#txtleftNavLastName").val('');
+        $("#FirstName").val('');
+        $("#LastName").val('');
+        $("#ddlSelectMode").val('');
+        $("#LeftNavSearchMode").val('');
+        $("#AdvanceSearch_Withallofthewords_new").val('');
+        $("#BrowseCurrentPageNumber").val("1");
+        $("#frmSearchResultIndex").submit();
+    }
+    function CheckAndSubmitSearchText() {
+
+        var ret = LeftSideKeyword();
+        if (ret) {
+            ClearFilter();
+            var allOfTheWords = $("#serpAdvanceSearchWithAllofTheWords").val();
+            $("#AdvanceSearch_Withallofthewords").val(allOfTheWords);
+            $("#AdvanceSearch_Withallofthewords_new").val('');
+            //var retainSearch = $('#RetainSearch').is(':checked');
+            //if (!retainSearch) {
+            //    $("#Location_PublicationId").val("");
+            //    $("#BrowsePublicationName").val('');
+            //    $("#BrowsePublicationID").val('');
+            //    $("#BrowseYear").val('');
+            //    $("#BrowseMonth").val('');
+            //    $("#BrowseMonthIndex").val("");
+            //    $("#BrowseDay").val('');
+            //    $("#BrowseMonthQuery").val('');
+            //    $("#BrowseDayQuery").val('');
+            //    $("#txtleftNavFirstName").val('');
+            //    $("#txtleftNavLastName").val('');
+
+            //    $("#FirstName").val('');
+            //    $("#LastName").val('');
+            //}
+            $("#BrowseCurrentPageNumber").val("1");
+            $("#frmSearchResultIndex").submit();
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
+
+</script>
+
+
+                                    </li>
+                                    <li class="leftpanel_loading">
+                                        <p class="loader" style="">Loading...</p>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- left pannel end -->
+                        <!-- right pannel start -->
+                        <div id="MainResultDiv" class="col-sm-12 col-md-9 col-lg-9">
+
+<input id="BrowseTotalPageNumber" name="BrowseTotalPageNumber" type="hidden" value="1" />
+<input id="BrowsePublicationName" name="BrowsePublicationName" type="hidden" value="" />
+<input id="BrowseYear" name="BrowseYear" type="hidden" value="1924" />
+<input id="BrowseMonth" name="BrowseMonth" type="hidden" value="" />
+<input id="BrowseDay" name="BrowseDay" type="hidden" value="" />
+<input id="BrowseCurrentPageNumber" name="BrowseCurrentPageNumber" type="hidden" value="1" />
+<input id="IsFirstPageLoaded" name="IsFirstPageLoaded" type="hidden" value="1" />
+<input id="ResetPageNumber" name="ResetPageNumber" type="hidden" value="1" />
+
+
+<input id="Searchsetjsonstring" name="Searchsetjsonstring" type="hidden" value="" />
+
+<input id="hdnIsBrowse" name="IsBrowse" type="hidden" value="0" />
+<input id="hdnBrowseResultCount" name="BrowseResultCount" type="hidden" value="8" />
+
+<input id="hdnConcatedMonthAndDayListatPageLoad" name="ConcatedMonthAndDayList" type="hidden" value="1,5,1|2,12,1|3,1,1|4,11,1|7,1,1|7,2,1|8,1,2|9,4,1|9,9,1|9,10,1|10,10,1|11,8,1|11,10,2|11,12,1|13,5,1|13,8,1|14,6,1|14,8,1|14,10,1|15,3,1|15,9,2|16,1,1|16,2,1|16,4,1|16,7,1|17,10,1|18,4,1|18,7,1|18,8,1|20,9,1|20,10,1|20,12,1|21,1,2|21,6,2|21,11,1|23,2,1|23,8,1|23,9,1|24,6,1|29,1,1|29,4,1" />
+
+
+
+<input type="hidden" id="hdnQstr" value="i%3df%26d%3d01%252f01%252f1924-01%252f31%252f1924%26e%3dmichael%2bcashman%26m%3dbetween%26ord%3de1%26bcn%3d1" />
+<input type="hidden" id="hdnRurl" value="%2fsearch%3fi%3df%26d%3d01%252F01%252F1924-01%252F31%252F1924%26e%3dmichael%2bcashman%26m%3dbetween%26ord%3de1%26bcn%3d1" />
+<input type="hidden" id="hdnQUrl" value="q=fileContent:((%22michael%20cashman%22))" />
+<input type="hidden" id="hdnPublicationUrl" value="" />
+<input type="hidden" id="hdnStateUrl" value="" />
+<input type="hidden" id="hdnCityUrl" value="" />
+<input type="hidden" id="hdnBrowseDateUrl" value="&amp;fq=%20(date:[1924-1-1T00:00:00.000Z%20TO%201924-12-31T23:59:59.999Z])" />
+<input type="hidden" id="hdnDateUrl" value="&amp;fq=%20(date:[1924-1-1T00:00:00.000Z%20TO%201924-1-31T23:59:59.999Z])" />
+<input type="hidden" id="hdnPublicationCountForByPass" value="0" />
+<input type="hidden" id="hdnfacetFieldString" value="{&quot;facet_fields&quot;:{
+      &quot;title&quot;:[
+        &quot;and&quot;,8,
+        &quot;daily&quot;,8,
+        &quot;herald&quot;,8,
+        &quot;newburyport&quot;,8,
+        &quot;news&quot;,8,
+        &quot;advertiser&quot;,0,
+        &quot;american&quot;,0,
+        &quot;bee&quot;,0,
+        &quot;boston&quot;,0,
+        &quot;chronicle&quot;,0,
+        &quot;comet&quot;,0,
+        &quot;commercial&quot;,0,
+        &quot;country&quot;,0,
+        &quot;courier&quot;,0,
+        &quot;essex&quot;,0,
+        &quot;gazett&quot;,0,
+        &quot;gazette&quot;,0,
+        &quot;hampshire&quot;,0,
+        &quot;impartial&quot;,0,
+        &quot;independent&quot;,0,
+        &quot;journal&quot;,0,
+        &quot;massachusetts&quot;,0,
+        &quot;merimack&quot;,0,
+        &quot;merrimack&quot;,0,
+        &quot;morning&quot;,0,
+        &quot;new&quot;,0,
+        &quot;of&quot;,0,
+        &quot;office&quot;,0,
+        &quot;or&quot;,0,
+        &quot;packet&quot;,0,
+        &quot;pennsylvania&quot;,0,
+        &quot;political&quot;,0,
+        &quot;post&quot;,0,
+        &quot;richmond&quot;,0,
+        &quot;salem&quot;,0,
+        &quot;signal&quot;,0,
+        &quot;spy&quot;,0,
+        &quot;star&quot;,0,
+        &quot;states&quot;,0,
+        &quot;statesman&quot;,0,
+        &quot;sun&quot;,0,
+        &quot;the&quot;,0,
+        &quot;thomas&quot;,0,
+        &quot;united&quot;,0,
+        &quot;whig&quot;,0,
+        &quot;worcester&quot;,0,
+        &quot;york&quot;,0]},
+    &quot;facet_ranges&quot;:{
+      &quot;date&quot;:{
+        &quot;counts&quot;:[
+          &quot;1924-01-01T00:00:00Z&quot;,8,
+          &quot;1924-02-01T00:00:00Z&quot;,0,
+          &quot;1924-03-01T00:00:00Z&quot;,0,
+          &quot;1924-04-01T00:00:00Z&quot;,0,
+          &quot;1924-05-01T00:00:00Z&quot;,0,
+          &quot;1924-06-01T00:00:00Z&quot;,0,
+          &quot;1924-07-01T00:00:00Z&quot;,0,
+          &quot;1924-08-01T00:00:00Z&quot;,0,
+          &quot;1924-09-01T00:00:00Z&quot;,0,
+          &quot;1924-10-01T00:00:00Z&quot;,0,
+          &quot;1924-11-01T00:00:00Z&quot;,0,
+          &quot;1924-12-01T00:00:00Z&quot;,0],
+        &quot;gap&quot;:&quot;+1MONTH&quot;,
+        &quot;start&quot;:&quot;1924-01-01T00:00:00Z&quot;,
+        &quot;end&quot;:&quot;1925-01-01T00:00:00Z&quot;}},
+    &quot;facet_intervals&quot;:{},
+    &quot;facet_heatmaps&quot;:{}}" />
+<input type="hidden" id="hdnCountryUrl" value="" />
+<input type="hidden" id="hdnbindresultSERPcontent" value="&lt;p class=&quot;show-page-txt&quot;&gt;Showing&lt;span&gt; 1 &lt;/span&gt; - &lt;span&gt; 8 &lt;/span&gt; of&lt;span&gt; 8 &lt;/span&gt; results for your search&lt;/p&gt;" />
+<input type="hidden" id="hdnbindresultSERPdatastr" value="&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240121_english_1&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Monday , January 21st, 1924&lt;/p&gt;&lt;p&gt;corporators are &lt;b&gt;Michael Cashman&lt;/b&gt;, Freeman J  Condon and  George Caah man...value ea&#39;ch  &lt;b&gt;Michael Cashman&lt;/b&gt; is president and has 98 shares; each of the other Incorporators has one share  Condon I9 i r&#171;  icnrer tinrt fli nrfp f &#39;n&#171;lmion Ih All throe are directors  There have boon 100 shares paid in as cash  DEADLOCK ON gg DECREE&#174; The House ways and means committee is deadlocked over the maximum surtax pf the proposed revenue  IjJ II  Eleven  Democrats and two Republicans are against reducing tho m iximum rate to 25 per cent , 13 RF publicans are for the Mellon rate of 25j per cent  Tn the latter  roup is Al Jen T...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Monday , January 21st, 1924&lt;/a&gt; &lt;a&gt;Page : 1&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240103_english_3&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Thursday , January 3rd, 1924&lt;/p&gt;&lt;p&gt;city, Hon  &lt;b&gt;Michael  Cashman&lt;/b&gt;   _  Mayor Caihman  ftamarks  Mayor Casliman said  “jt is Indeed a real  pleasure for me to appear before you once again at this, your annual football banquet  As &#39;chief executive of the city, while it   has been all of the games in which you have participated,  1 bave, nevertheless, followed with keen &#39;enthusiasm and appreciation the efforts you have put forth, this , past season a  members of the Newburyport High  school football squad  I rejoice rest&#39; of tha townspeople in the clean, manly way In  which you have conducted —yourselves, both on and ottt the field of —play  Jou tJia ve...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Thursday , January 3rd, 1924&lt;/a&gt; &lt;a&gt;Page : 3&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240107_english_1&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Monday , January 7th, 1924&lt;/p&gt;&lt;p&gt;Sioithw Hort  &lt;b&gt;Michael Cashman&lt;/b&gt; morning sworn in for a fl) years’ term as mayor of Mev/buryport, the ceremony haractcr, taking place fn hamber at 10 o’clock  except flTARIAN YOUN PE 0PLE CONVi Isja Uity i  reel Peebles were all present whai&#39;J Jit WIHiam J Cusack called loto order  Councillors 0 Souths were appointed3oCOnl Q) notify the 1 glllors elecP wor &#39;rea ily  ft oath of cCaohmafi ij BidntQ  ifier m r— Op,  Xne  jfiBHSefer Liiiy ordi   o0&#176; of Elttle  rSfH e  s justice of JCbur Sworn ii &#171; in  There  tr fis but the menJS  to lines  &#187;tween thrad few delays i l the i etts h,er 5 and &#39;on&#39; lltlon, ,r s ched y, while tho Mermf...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Monday , January 7th, 1924&lt;/a&gt; &lt;a&gt;Page : 1&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240108_english_1&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Tuesday , January 8th, 1924&lt;/p&gt;&lt;p&gt;f  Mayor &lt;b&gt;Michael Cashman&lt;/b&gt; last even  the occasion being a part of the  in ng delivered his annual inaugural ad  lauguration exercises of the municipal dress to the city council in the City &#39;government of 1924  The mayor took Hall auditorium in the presence of the oath of office as tho city  chief ex  that body and a gathering of citizens, St&#187; consequences, she Is still suffering’ Vice President—Mins Eunice Thor nerypusly to the extent of not being nell  able to do remunerative work  She is Secretary—Miss Marjorie Becker, therefore entitled to a continuance of her ii cekly compenpatlon of  7 a week  N...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Tuesday , January 8th, 1924&lt;/a&gt; &lt;a&gt;Page : 1&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240108_english_5&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Tuesday , January 8th, 1924&lt;/p&gt;&lt;p&gt;business city, &lt;b&gt;Michael Cashman&lt;/b&gt;, the mayor, being a holdet  of more tfcan five shares  This Vas received and filed  Councillor Little said, however that the notice was  insufficient and unsatisfactory and that notice was required under the law for ea  h contract separately  Pole Location Asked  A pole location at corner of State and Essex streets was petitioned for by the Gas Se Electric Company and a hearing ordered Monday evening, Jan  28  tfart made with the city in accordance with Section 27, Chapter 43 of General Laws  c Councillor Burke proceeded to point out the law and to the fact that no mayor,...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Tuesday , January 8th, 1924&lt;/a&gt; &lt;a&gt;Page : 5&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240129_english_7&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Tuesday , January 29th, 1924&lt;/p&gt;&lt;p&gt;Willis Currier &lt;b&gt;Michael Cashman&lt;/b&gt; George H  Bliss Benjamin Pearson Edward Osgofid Charles F  A  Hall Allan IL Shepard Jerome A  Hardy Published as required by Public SCaUHe  _ Attest  J  WILLIS CURRIER, Clerk  _Jnn  29, 1924  ty Any other act contrary to good order and discipline, or constituting   neglect of duty or a violation of the rules of tho Department  Conduct of Officers  I want to call your attention to Article 32 See how many of you  have violated this article  I want to call your attention alsa_to Articles 33 and 34  These  articles are as follows  32 Each Member  In his conduct  and deportment, must be quiet...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Tuesday , January 29th, 1924&lt;/a&gt; &lt;a&gt;Page : 7&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240121_english_5&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Monday , January 21st, 1924&lt;/p&gt;&lt;p&gt;Ryan, Mayor &lt;b&gt;Michael Cashman&lt;/b&gt; of Xew buryport, Louis E  Watson of Boston, Chief J  H  Saunders of the Lowell Fire Department  Thomas F  McGrath of Newburyport state treasurer of the K  of C , John assistant editor of tbe Lowell Sun; Charles H  Landers of Lowell, Councillor Hennessey of Lowell, John H  O&#39;Neil and Joseph W Meehan of this town  Ail the speakers gave some very Interesting remarks on work pertaining to the order  The following&#39; was the program  Solo, James Gallagher  Remarks  Mayqr Cashman of Newburyport Solo, Ryder Feeley  Remarks, Louis Watson, Solo, William Smith  Remarks, John Remarks,...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Monday , January 21st, 1924&lt;/a&gt; &lt;a&gt;Page : 5&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div class=&quot;searchResultPanel&quot;&gt;&lt;h2&gt;&lt;a href = &quot;https://newburyport.advantage-preservation.com/viewer/?i=f&amp;by=1924&amp;bdd=1920&amp;d=01011924-01311924&amp;e=michael%20cashman&amp;m=between&amp;ord=e1&amp;fn=newburyport_daily_news_and_newburyport_herald_usa_massachusetts_newburyport_19240116_english_7&amp;df=1&amp;dt=8&amp;cid=2710&quot; &gt; Newburyport Daily News and Newburyport Herald&lt;/a&gt;&lt;/h2&gt;&lt;p class=&quot;sm-txt&quot;&gt;Wednesday , January 16th, 1924&lt;/p&gt;&lt;p&gt;charge of &lt;b&gt;Michael Cashman&lt;/b&gt; as chairman of tho committee for the day  Air  Sulliyau  with his accustomed eloquence, ue lighted those who listened to him  TUESDAY NIGHT CLUB  The Tuesday Night Club met last evening with Rev   Laurence Hayward on Mari et street The essayist was Dr  Q  A &#39;Trail, and the subject was Water,  being a discussion of the present and future water supply the city with which Dr  Hall, as ‘a member of the water board, is familiar and very mii&#39;h concerned  SGOFFLAW FOR THE DRINKERS Dilcinre King of Quincy laft night announced that ‘ scofflawr&#39;’ is the Winning unifi in the contest for the  200...&lt;/p&gt;&lt;div class=&quot;link-txt-row&quot;&gt;&lt;a&gt;Newburyport Daily News and Newburyport Herald&lt;/a&gt; &lt;a&gt;Newburyport&lt;/a&gt;&lt;a&gt;Massachusetts&lt;/a&gt;&lt;a&gt;Wednesday , January 16th, 1924&lt;/a&gt; &lt;a&gt;Page : 7&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;" />
+<input type="hidden" id="hdnpage" value="SERP" />
+<div class="listing-block">
+    <div>
+
+        
+        <div class="col-md-12" style="margin-top:10px;font-size: 160%;color: #0f4880;"><h3>Research</h3></div>
+        <div class="col-md-12" ><h5 style="font-size: 93.5%;">You Are Searching For Pages Containing:</h5></div>
+        <div>
+
+<form action="/search" id="frmSearchResultIndex" method="post"><input id="Searchsetjsonstring" name="Searchsetjsonstring" type="hidden" value="" /><input id="LeftNavSearchMode" name="LeftNavSearchMode" type="hidden" value="between" /><input id="AdvanceSearch_DateFrom" name="AdvanceSearch.DateFrom" type="hidden" value="01/01/1924" /><input id="AdvanceSearch_DateTo" name="AdvanceSearch.DateTo" type="hidden" value="01/31/1924" /><input id="AdvanceSearch_DateFromDefault" name="AdvanceSearch.DateFrom" type="hidden" value="01/01/1924" /><input id="AdvanceSearch_DateToDefault" name="AdvanceSearch.DateTo" type="hidden" value="01/31/1924" />    <input type="hidden" value="1963" id="maxDate" />
+    <input type="hidden" value="1773" id="minDate" />
+    <input type="hidden" id="hdnViewAll" value="1843,1844,1845,1846,1847,1848,1849,1850,1851,1855,1856,1857,1858,1859,1860,1861,1864,1865,1862,1866,1867,1868,1869,1870,1871,1872,1873,1876,1875,1874,1877,1878,1879,1880,1881,1882,1883,1884,1885,1886,1887,1888,1890,1889,1891,1892,1893,1894,1895,1896,1897,1898,1900,1899,1901,1902,1903,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1953,1952,1954,1955,1956,1957,1958,1959,1960,1961,1962,1799,1809,1810,1808,1811,1807,1806,1805,1804,1803,1820,1821,1818,1819,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1834,1837,1836,1835,1838,1839,1840,1841,1842,1852,1853,1854,1863,1797,1798,1800,1801,1802,1812,1813,1814,1815,1816,1817,1775,1776,1777,1773,1774,1786,1787,1791,1793,1794,1784,1785,1795,1796,1783,1921,1922,1923,1924,1925,1926,1927,1928,1929,1930,1931,1932,1933,1934,1935,1936,1937,1938,1939,1940,1941,1943,1944,1945,1946,1947,1948,1949,1950,1951,1963,1788,1789,1790,1792" />
+    <input type="hidden" id="hdnDecadeAll" />
+    <input type="hidden" id="SQBmaxheightflag" value="false" />
+    <input type="hidden" id="SearchTextBlurb" />
+    <div id="collapseExample" class="collapse search-query-form-wrapper col-md-12" tabindex="0">
+        <div id="buildercontroldiv" class="search-fixed-inner-wrapper">
+            <div id="cont">
+                <div class="row Clonetemplate" id="template_1">
+                    <div class="col-md-11 col-sm-11 col-xs-12">
+                        <div class="UserCTRL row">
+                            <div class="dateSelectFld col-lg-2 col-md-2 col-sm-2 hidden search-added-fld" style="margin-right: -22px;">
+                                <select id="jointype_1" class="classic cstmjoinselectwdth">
+                                    <option value="1">And</option>
+                                    <option value="2">Or</option>
+                                </select>
+                            </div>
+                            <div class="dateSelectFld customdropdown col-lg-4 col-md-4 col-sm-4" style="padding-right:9px; padding-left:0px;">
+                                <select id="searchtype_1" class=" classic cstmselectwidth" tabindex="0">
+                                    
+                                    <option value="1">All Of The Words</option>
+                                    <option value="2">Exact Phrase</option>
+                                    <option value="3">Any Of The Words</option>
+                                    <option value="4" disabled="disabled">None Of The Words</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6 col-md-6 col-sm-6 searchFldRow" style="padding-right:0px;">
+                                
+                                <input type="text" id="txtsearchterm_1" class="inputTooltip fullrowtxt SearchtextInputIpad" onkeypress="LeftAdvanceSearchPostOnKeyPress(event);" maxlength="100" autocomplete="off" placeholder="Find people AND places AND events" style="border-style: solid;border-width: 0px 0px 0px 0px;border-color: #888;font-size:15px;" />
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-1 col-sm-1 col-xs-12 searchFldRow">
+                        <span class="searchplusBtn" style="margin-right: 4px;" id="btnaddfield_1" tabindex="0"><i class="fa fa-plus" aria-hidden="true" data-placement="right" data-toggle="tooltip" title="" data-original-title="Add"></i></span>
+                        <span class="searchminiusBtn" style="margin-right: 4px;" id="btnClearField_1" tabindex="0"><i class="fa fa-minus" aria-hidden="true" data-placement="right" data-toggle="tooltip" title="" data-original-title="Clear"></i></span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="col-md-9 col-sm-9 col-xs-12">
+                        <div class="UserCTRL row">
+                            <div class="col-xs-12 col-md-4 col-lg-5 col-sm-4 sx-no-left-padd sx-no-right-padd" style="padding-left:0px;">
+                                <div class="form-group">
+                                    <div class="dateSelectFld sx-no-left-padd" style="padding-right:0;">
+                                        <select id="ddlSelectMode" class="classic cstmselectwidth">
+                                            <option value="between">Between</option>
+                                            <option value="on">On</option>
+                                            <option value="before">Before</option>
+                                            <option value="after">After</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="innerDateFldPanel col-sm-8 col-xs-12 col-md-8 col-lg-8 DTcustmMarg cstmwidth" style="padding-left:15px;margin-left: -25px;">
+                                <div class="dateFieldPanel form-group">
+                                    <div class='input-group date' id="dtpstart">
+                                        <span class="dateIcon" id="dtIconFrom"></span>
+                                        
+                                        <input type="text" style="padding-left: 20px;outline-color: transparent;" id="inptStartDate" value="01/01/1924" autocomplete="off" data-toggle="tooltip" data-placement="bottom"
+                                               title="Enter A Beginning Date For Your Search (MM/DD/YYYY) Or Select From The Calendar Below" tabindex="0" />
+                                        <span class="input-group-addon hideDatePicker">
+                                            <span id="imgDateFrom" class="glyphicon glyphicon-calendar hidden"></span>
+                                        </span>
+                                    </div>
+                                    <div class="dateToText">
+                                        <p id="dateHifen" style="margin-left: -14px;">And</p>
+                                        <span id="spnDateRangePicker" class="input-group-addon hideDatePicker">
+                                            <span class="glyphicon glyphicon-calendar"></span>
+                                        </span>
+                                    </div>
+                                    <div class='input-group date' id='dtpend'>
+                                        <span class="dateIcon" id="dtIconTo"><i class="fa fa-calendar" aria-hidden="true"></i></span>
+                                        
+                                        <input type='text' style="padding-left: 20px;outline-color: transparent;" id="inptEndDate" value="01/31/1924" onkeypress="LeftAdvanceSearchPostOnKeyPress(event);" autocomplete="off" data-toggle="tooltip" data-placement="bottom"
+                                               title="Enter An End Date For Your Search (MM/DD/YYYY) Or Select From The Calendar Below" tabindex="0" />
+                                        <span class="input-group-addon hideDatePicker">
+                                            <span id="imgDateTo" class="glyphicon glyphicon-calendar hidden"></span>
+                                        </span>
+                                    </div>
+                                    <div class="clearfix"></div>
+
+                                </div>
+                                <div class="clear-tooltip">
+                                    
+                                    <span class="searchCancelBtn" style="margin-right: -5px;" id="Cleardate" tabindex="0"><i class="fa fa-times-circle-o" aria-hidden="true" data-placement="right" data-toggle="tooltip" title="Clear"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-sm-3 col-xs-12 search-submit-btn" style="padding-right:0px;">
+                        <button type="button" class="btn btncolor pull-left" style="display:block;" id="btnSearchMore">
+                            Refine Search                         </button>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+<script type="text/javascript">
+    function removelast(elem) {
+        var firstid, newid;
+        $("#cont>div").each(function (i) {
+            //firstid = $("#cont>div:eq(" + $("#cont>div").index(elem)+")").attr('id').split('_')[1];
+            if (!$(this).hasClass('hidden')) {
+                firstid = $(this).attr('id').split('_')[1];
+
+                return false;
+            }
+        });
+        if ($(elem).attr('id').split('_')[1] == firstid) {
+            $("#txtsearchterm_" + firstid).val("");
+            $("#searchtype_" + firstid).val("1");
+            if ($("#cont>div").length > 1) {
+                newid = $("#cont>div:eq(" + ($("#cont>div").index(elem) + 1) + ")").attr('id').split('_')[1];
+                $("#template_" + firstid).addClass('hidden');
+                $("#jointype_" + newid).parent().addClass('hidden');
+            }
+
+        }
+        else {
+            $(elem).remove();
+        }
+
+
+        //if ($("#hdnpage").val() == "SERP") {
+        //    $("#innerMbdy").addClass('search-height-overflow');
+        //}
+    }
+</script>
+
+
+        </div>
+        <div class="row">
+            <div class="col-sm-12 col-md-12 col-lg-12 pull-right text-right">
+                <div>
+                    <label style="padding-right:5px;font-size: 100%;"><em>Search Query Builder</em></label>
+                    <a class="btn btn_collapse btncolor" role="button" id="btncollapse" data-toggle="tooltip" title="Search Query Builder" tabindex="0">
+                        <i class="fa fa-arrow-up hidden" aria-hidden="true"></i>
+                        <i class="fa fa-arrow-down" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div id="divPaginationContent" class="col-sm-6 col-md-6 col-lg-6">
+                <ul class="pagination"><li class="active"><a href="javascript:void(0)" id="lnkGoPageLink1"onclick ="BindSinglePageByLoading('1','1')">1</a></li></ul>
+            </div>
+            <div class="col-sm-6 col-md-6 col-lg-6" id="dvSearchResultCount">
+            </div>
+        </div>
+    </div>
+    <div >
+        <div class="loader">Loading...</div>
+
+        <ul id="dvSearchResult"></ul>
+    </div>
+</div>
+
+
+
+
+<div class="row">
+    <div id="divPaginationContent2" class="col-sm-12 col-md-12 col-lg-12 text-right">
+        <ul class="pagination"><li class="active"><a href="javascript:void(0)" id="lnkGoPageLink1"onclick ="BindSinglePageByLoading('1','1')">1</a></li></ul>
+    </div>
+</div>
+
+
+                        </div>
+                        <!-- right pannel end -->
+</form>            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="/Scripts/jquery.js"></script>
+<script src="/Scripts/bootstrap.min.js"></script>
+
+
+<script src="/Scripts/SearchPageScript.js"></script>
+<script src="/Scripts/web/daterangepicker.js"></script>
+<script src="/Scripts/web/bootstrap-datepicker.js"></script>
+
+<script src="/Scripts/web/bootstrap-datepicker.js"></script>
+<link href="/Content/DesignV2/css/daterangepicker.css" rel="stylesheet" />
+<link rel="stylesheet" type="text/css" href="/Scripts/tooltipster/dist/css/tooltipster.bundle.css" />
+<script type="text/javascript" src="/Scripts/tooltipster/dist/js/tooltipster.bundle.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.js"></script>
+<script type="text/javascript" src="/Scripts/web/moment.js"></script>
+<script src="/Scripts/web/daterangepicker.js"></script>
+<script src="/Scripts/SearchQueryBuilderScript.js"></script>
+
+
+
+<!-- Footer Start -->
+<footer>
+    
+        <ul>
+                        <li>
+                            
+                            <a href="https://newburyport.advantage-preservation.com"><img src="/Content/assets/ResizeSmallLogo/ADV_PRES_BLACK3dce5caae0d94fb1a5e3ad1c258a0fdb.png" alt="https://newburyport.advantage-preservation.com" class="img-responsive"></a>
+                        </li>
+                        <li>
+                            
+                            <a href="https://newburyport.advantage-preservation.com"><img src="/Content/assets/ResizeSmallLogo/newbur-logo284d9e8169ac4d858bf17cb059f390e8.png" alt="https://newburyport.advantage-preservation.com" class="img-responsive"></a>
+                        </li>
+
+
+        </ul>
+                <div id="advantageFooter">
+                    <div class="footer_bottom_sec">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="right_border">
+                                        <h4><a href="http://www.advantagearchives.com/" target="_blank">Learn More Advantage Archives</a></h4>
+                                        <p><a href="http://www.advantagearchives.com/about-advantage-archives/" class="footerText" target="_blank">About Advantage Archives</a></p>
+                                        <p><a href="http://www.advantagearchives.com/services/microfilm-digitization-services/why-digitize/" class="footerText" target="_blank">Why Partner With Advantage?</a></p>
+                                        <p><a href="http://www.advantagearchives.com/markets/" class="footerText" target="_blank">Learn More About Who Advantage Partners With</a></p>
+                                        <p><a href="http://www.advantagearchives.com/services/" class="footerText" target="_blank">Learn More About What Advantage Offers Their Partners</a></p>
+
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="right_border">
+                                        <h4><a href="http://www.advantagearchives.com/services/digital-archive-hosting/" target="_blank">Discover The Community History Archives</a></h4>
+                                        <p><a href="http://www.advantagearchives.com/blog/cha_overview/" class="footerText" target="_blank">How The Archives Work</a></p>
+                                        <p><a href="http://www.advantagearchives.com/services/digital-archive-hosting/" class="footerText" target="_blank">Your Community’s History Online</a></p>
+                                        <p><a href="https://resources.advantagearchives.com/home/" class="footerText" target="_blank">Research Tips</a></p>
+                                        <p><a href="http://www.advantagearchives.com/blog/" class="footerText" target="_blank">Read All About it! </a></p>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+
+                                    <h4><a href="http://www.advantagearchives.com/contact/" target="_blank">Connect With Advantage Archives:</a></h4>
+                                    
+                                    <p>Call Us: <a class="blue_txt" href="tel:855-303-2727" target="_blank">855-303-2727</a></p>
+                                    <p>Email Us: <a class="blue_txt" href="mailto:info@advantagearchives.com" target="_blank">info@AdvantageArchives.com</a></p>
+                                    
+                                    
+                                    <p>Follow Advantage Archives</p>
+                                    <a href="https://www.facebook.com/AdvantageArchives/?business_id=139105410079246" id="btnfb" target="_blank"><img src="/Content/DesignV2/img/rsz_facebook_circle_color-128.png" alt="Facebook"></a>
+                                    <a href="https://www.linkedin.com/company/advantagearchives/" id="btnlinkedin" target="_blank"><img src="/Content/DesignV2/img/rsz_linkedin_circle_color-128.png" alt="LinkedIn"></a>
+                                    <a href="https://twitter.com/ADVarchives" id="btntwitter" target="_blank"><img src="/Content/DesignV2/img/rsz_small-blue-twitter-icon.png" alt="Twitter"></a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="footer_bottom_link">
+                        <div class="container">
+                            <a href="/privacy-policy" target="_blank">Privacy Policy</a>
+                            <a href="/terms-and-conditions" target="_blank">Terms & Conditions</a>
+                            <a href="/termsof-use" target="_blank">Disclaimer</a>
+                            <a href="/copyright-policy" target="_blank">Copyright Policy</a>
+                            <a href="/dmca-and-copyright-takedown" target="_blank">DMCA and Copyright Takedown</a>
+                            <a href="/sitemap" target="_blank">Sitemap</a>
+                        </div>
+                    </div>
+
+                    <div class="footer_bottom_text">
+                        <div class="container">
+                            <p>These newspapers have been made available to the community for the purpose of research, study and to satisfy curiosity. Due to the nature of the colloquialisms, culture, attitude, region, and/or political climate of the various time periods represented, some content me be viewed by some as “inappropriate" if viewed outside of their historical context. In addition, the newspaper pages, logos, branding, mast heads and other identifiers of the publications are the trademarks of the newspaper publishers. Our use of newspaper content contained in this archive  in no way implies an affiliation with, or endorsement from, the publisher.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+    
+
+</footer>
+<!-- Footer End -->
+
+<script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5d33ab322c60afc3"></script>
+<script>
+    var DomainName = window.location.href.toString();
+    console.log(DomainName);
+    console.log(DomainName.indexOf('/search'));
+    if (DomainName.indexOf('/search') < 0) {
+        $(".toggle-btn").hide();
+    }
+
+</script>
+
+
+    </div>
+
+    <div>
+        <div class="bright_contrestfixed" title="Brightness and Contrast control">
+            <div class="brigt_contrast_icon">
+                <ul>
+                    <li>
+                        <img src="/Content/DesignV2/img/brightness.png" />
+                    </li>
+                    <li><img src="/Content/DesignV2/img/contrast.png" /></li>
+                    <li>
+                        <img src="/Content/DesignV2/img/font-size.png" />
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="briness_conbox">
+            <h3>Change Brightness & Contrast</h3>
+            <div class="bright_contrastclose"><a href="javascript:void(0)"><i class="fa fa-times-circle" aria-hidden="true"></i></a></div>
+            <div class="brightness_title">Brightness: <span id="brightValue"></span></div>
+            <div class="brightness_conslider"> <input type="range" min="25" max="175" value="100" class="slider" id="myRange"></div>
+            <div class="brightness_title">contrast: <span id="conValue"></div>
+            <div class="brightness_conslider"> <input type="range" min="25" max="175" value="100" class="slider" oninput="myFunction()" id="contrastSlider"></div>
+            <div class="brightness_title">Text Size: <span id="textsizeValue"></span></div>
+            <div class="brightness_conslider"> <input type="range" min="85" max="115" value="100" class="slider" id="textSlider"></div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Analytics ================================================== -->
+    <script>
+        var _gauges = _gauges || [];
+        (function () {
+            var t = document.createElement('script');
+            t.type = 'text/javascript';
+            t.async = true;
+            t.id = 'gauges-tracker';
+            t.setAttribute('data-site-id', '4f0dc9fef5a1f55508000013');
+            t.src = '//secure.gaug.es/track.js';
+            var s = document.getElementsByTagName('script')[0];
+            s.parentNode.insertBefore(t, s);
+        })();
+    </script>
+
+    <script type="text/javascript" language="javascript">
+        $("form input[type='text']").attr("spellcheck", false);
+
+        $("#findpagewithshowhide").click(function () {
+            $header = $(this);
+            //getting the next element
+            $content = $header.next();
+
+            //open up the content needed - toggle the slide- if visible, slide up, if not slidedown.
+            $content.slideToggle(500, function () {
+
+                if ($content.is(":visible")) {
+                    document.getElementById("findpagewithshowhide").innerHTML = "<img src='/Content/assets/ico/icon_minus.png' alt='Hide'>";
+                }
+                else {
+                    document.getElementById("findpagewithshowhide").innerHTML = "<img src='/Content/assets/ico/icon_plus.png' alt='Show'>";
+                }
+            });
+        });
+
+        function ShowHideYear() {
+            var moreYear = $("#dvMoreYear");
+            if ($("#ancMoreYear").text() == "More") {
+                moreYear.show();
+                $("#ancMoreYear").text("Less");
+            }
+            else {
+                moreYear.hide();
+                $("#ancMoreYear").text("More");
+            }
+            $("#ancMoreYear").attr("style", "top:" + $("#divYearMore").innerHeight() + "px !important");
+
+        }
+
+        function ShowHideTitle() {
+            var moreYear = $("#divMoreTitle");
+            if ($("#ancMoreTitle").text() == "More") {
+                moreYear.show();
+                $("#ancMoreTitle").text("Less");
+            }
+            else {
+                moreYear.hide();
+                $("#ancMoreTitle").text("More");
+            }
+            $("#ancMoreTitle").attr("style", "top:" + $("#divTitleMore").innerHeight() + "px !important");
+
+        }
+    </script>
+
+    <script type="text/javascript">
+        //$(function () {
+        $(document).ready(function () {
+
+            $("#bs-example-navbar-collapse-1").addClass('hidden');
+
+            var status;
+
+            if ($('#DivHiddenPubname').length > 0) {
+                if ($('#DivHiddenPubname').val() != null) {
+                    var CurrentPubName = $('#DivHiddenPubname').val();
+                    var PreviousPubName = getCookie("pubCookie");
+                    var HiddenStatus = getCookie("HiddenStatus");
+                    if (CurrentPubName != PreviousPubName) {
+                        $('#mySlideContent').css('display', 'block');
+                        $('#Divnavigationlink').css('display', 'none');
+                        delCookie("pubCookie", -1);
+                    }
+                    else if (CurrentPubName == PreviousPubName && HiddenStatus == 0) {
+                        $('#mySlideContent').css('display', 'block');
+                        $('#Divnavigationlink').css('display', 'none');
+                        delCookie("pubCookie", -1);
+                    }
+                    else {
+                        $('#mySlideContent').css('display', 'none');
+                        $('#Divnavigationlink').css('display', 'block');
+                        if ($("#btddivexpandcollaps").text() == "Hide Search") {
+                            $("#btddivexpandcollaps").text("Show Search");
+
+                        }
+                    }
+                }
+            }
+
+            else {
+                $('#mySlideContent').css('display', 'block');
+                $('#Divnavigationlink').css('display', 'none');
+            }
+            //$('#mySlideContent').css('display', 'none');
+            $('#btShowNavigation').click(function () {
+                delCookie("HiddenStatus", -1);
+                if ($('#DivHiddenPubname').length > 0) {
+                    if ($('#DivHiddenPubname').val() != null) {
+                        var pubname = $('#DivHiddenPubname').val();
+                        if ($("#btddivexpandcollaps").text() == "Show Search") {
+                            status = 1;
+                        }
+                        else {
+                            status = 0;
+                        }
+                        createCookie("HiddenStatus", status, "1");
+                        createCookie("pubCookie", pubname, "1");
+                    }
+
+                }
+
+                $('#mySlideContent').slideToggle('slow');
+                $('#Divnavigationlink').slideToggle('slow');
+
+                $('#divviewar').css('padding-top', '0px');
+                $("#btddivexpandcollaps").html("Hide Search")
+                delCookie("HiddenStatus", -1);
+                status = 0;
+                createCookie("HiddenStatus", status, "1");
+
+                $(this).toggleClass('slideSign');
+                return false;
+            });
+
+            $('#btnHideNavigation').click(function () {
+                delCookie("HiddenStatus", -1);
+                if ($('#DivHiddenPubname').length > 0) {
+                    if ($('#DivHiddenPubname').val() != null) {
+
+                        var pubname = $('#DivHiddenPubname').val();
+                        if ($("#btddivexpandcollaps").text() == "Show Search") {
+                            status = 1;
+                        }
+                        else {
+                            status = 0;
+                        }
+                        createCookie("HiddenStatus", status, "1");
+                        createCookie("pubCookie", pubname, "1");
+                    }
+
+                }
+
+                $('#mySlideContent').slideToggle('slow');
+                $('#Divnavigationlink').slideToggle('slow');
+                $('#divviewar').css('padding-top', '0px');
+                $("#btddivexpandcollaps").text("Show Search")
+                delCookie("HiddenStatus", -1);
+                status = 1;
+                createCookie("HiddenStatus", status, "1");
+
+                $(this).toggleClass('slideSign');
+                return false;
+            });
+        });
+
+        function createCookie(name, value, days) {
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                var expires = "; expires=" + date.toGMTString();
+            }
+            else var expires = "";
+            document.cookie = name + "=" + value + expires + "; path=/";
+        }
+        function getCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+        function delCookie(name, time) {
+            var exdate = new Date();
+            exdate.setDate(exdate.getDate() + time);
+            document.cookie = name + "=; expires=" + exdate.toUTCString();
+        }
+        //$(document).ready(function () {
+        //    //alert();
+        //    $('footer').eq(1).addClass('hidden');
+        //});
+        $('button.navbar-toggle').click(function () {
+
+            //$("div#bs-example-navbar-collapse-1").collapse("slow");
+            if ($("div#bs-example-navbar-collapse-1").hasClass('hidden'))
+                $("div#bs-example-navbar-collapse-1").removeClass('hidden')
+            else
+                $("div#bs-example-navbar-collapse-1").addClass('hidden')
+        });
+    </script>
+
+    <script>
+
+        $(document).ready(function () {
+            //Commented for localhost
+            //if (location.protocol != 'https:') {
+            //    location.href = 'https:' + window.location.href.substring(window.location.protocol.length);
+            //}
+            $(".bright_contrestfixed").click(function () {
+                $(this).removeClass("active");
+                $(".briness_conbox").removeClass("openbrightToggle");
+                $(this).addClass("active");
+                $(".briness_conbox").addClass("openbrightToggle");
+            });
+            $('.bright_contrastclose').click(function () {
+
+                $(".bright_contrestfixed").removeClass('active');
+                $(".briness_conbox").removeClass("openbrightToggle");
+            });
+            var brightnessValue = getCookie("brightness");
+            var contrastValue = getCookie("contrast");
+            var textsizeValue = getCookie("fontsize");
+            if (brightnessValue != "") {
+                document.getElementById("myRange").value = brightnessValue;
+                //var x = document.getElementsByTagName("BODY")[0];
+                var x = document.getElementById("contentDiv");
+                if (contrastValue == "" || contrastValue == null) {
+                    x.style.filter = "brightness(" + brightnessValue + "%)";
+                }
+                else {
+                    x.style.filter = "contrast(" + contrastValue + "%)";
+                    x.style.filter = "brightness(" + brightnessValue + "%)";
+                }
+                document.getElementById("brightValue").innerHTML = brightnessValue;
+            }
+            if (contrastValue != "") {
+                document.getElementById("contrastSlider").value = contrastValue;
+                //var x = document.getElementsByTagName("BODY")[0];
+                var x = document.getElementById("contentDiv");
+                if (brightnessValue == "" || brightnessValue == null) {
+                    x.style.filter = "contrast(" + contrastValue + "%)";
+                }
+                else {
+                    x.style.filter = "brightness(" + brightnessValue + "%)";
+                    x.style.filter += "contrast(" + contrastValue + "%)";
+                }
+
+                document.getElementById("conValue").innerHTML = contrastValue;
+            }
+            if (textsizeValue != "") {
+                document.getElementById("textSlider").value = textsizeValue;
+                //var x = document.getElementsByTagName("BODY")[0];
+                var x = document.getElementById("contentDiv");
+                x.style.filter = "font-size(" + textsizeValue + "%)";
+                $('#frmSearchResultIndex').css("font-size", textsizeValue + "%");
+                $('.section-body').css("font-size", textsizeValue + "%");
+                document.getElementById("textsizeValue").innerHTML = textsizeValue;
+            }
+        });
+        var slider = document.getElementById("myRange");
+        var textSlider = document.getElementById("textSlider");
+        var outputBright = document.getElementById("brightValue");
+        var outputCon = document.getElementById("conValue");
+        var outputTextSize = document.getElementById("textsizeValue");
+        function myFunction() {
+            var slider = document.getElementById("contrastSlider");
+            //var x = document.getElementsByTagName("BODY")[0];
+            var x = document.getElementById("contentDiv");
+            var brightnessValue = getCookie("brightness");
+            if (brightnessValue == "" || brightnessValue == null) {
+                x.style.filter = "contrast(" + slider.value + "%)";
+            }
+            else {
+                x.style.filter = "brightness(" + brightnessValue + "%)";
+                x.style.filter += "contrast(" + slider.value + "%)";
+            }
+            outputCon.innerHTML = slider.value;
+            document.cookie = "contrast=" + slider.value + "; path=/";
+            removeModalAttribute();
+            alignModal();
+        }
+        slider.oninput = function () {
+            //var x = document.getElementsByTagName("BODY")[0];
+            var x = document.getElementById("contentDiv");
+            var contrastValue = getCookie("contrast");
+            if (contrastValue == "" || contrastValue == null) {
+                x.style.filter = "brightness(" + this.value + "%)";
+            }
+            else {
+                x.style.filter = "contrast(" + contrastValue + "%)";
+                x.style.filter += "brightness(" + this.value + "%)";
+            }
+            outputBright.innerHTML = this.value;
+            document.cookie = "brightness=" + this.value + "; path=/";
+            removeModalAttribute();
+            alignModal();
+        }
+
+        textSlider.oninput = function () {
+            //var x = document.getElementsByTagName("BODY")[0];
+            var x = document.getElementById("contentDiv");
+            x.style.filter = "font-size(" + this.value + "%)";
+
+            $('#frmSearchResultIndex').css("font-size", $(this).val() + "%");
+            $('.section-body').css("font-size", $(this).val() + "%");
+
+            outputTextSize.innerHTML = textSlider.value;
+            document.cookie = "fontsize=" + this.value + "; path=/";
+            removeModalAttribute();
+            alignModal();
+        }
+
+        function getCookie(cname) {
+            var name = cname + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') {
+                    c = c.substring(1);
+                }
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+
+        function removeModalAttribute() {
+            $("#myYearModal").css("top", "");
+        }
+
+        jQuery.fn.center = function () {
+            this.css("position", "absolute");
+            this.css("top", Math.max(0, (($(window).height() - $(this).outerHeight()) / 2) +
+                $(window).scrollTop()) + "px");
+            this.css("left", Math.max(0, (($(window).width() - $(this).outerWidth()) / 2) +
+                $(window).scrollLeft()) + "px");
+            return this;
+        }
+
+        function alignModal() {
+            var modalDialog = $("#myYearModal").find(".modal-dialog");
+            //modalDialog.css("margin-top", Math.max(0, ($(window).height() - modalDialog.height()) / 2));
+            brightnessValue = getCookie("brightness");
+            contrastValue = getCookie("contrast");
+            if ((brightnessValue != "" && brightnessValue != null) || (contrastValue != "" && contrastValue != null)) {
+                $(modalDialog).center();
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
