@@ -449,9 +449,8 @@ class NewspaperSearcher:
                 raise Exception(f"Invalid date format. Please use MM/DD/YYYY format. Error: {e}")
         search_term = self.search_term.get().strip()
         
-        # Build search URL based on actual site structure
-        search_url = f"{self.base_url}/search"
-        params = {
+        # Build base search parameters
+        base_params = {
             'i': 'f',  # Search mode identifier
             'd': f"{start_date}-{end_date}",  # Date range in MM/DD/YYYY-MM/DD/YYYY format
             'e': search_term,  # Exact phrase search term
@@ -460,7 +459,7 @@ class NewspaperSearcher:
             'bcn': '1'  # Collection parameter
         }
         
-        # Make request with proper headers
+        # Set up session with proper headers
         session = requests.Session()
         session.headers.update({
             'User-Agent': self.config.get('user_agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36'),
@@ -472,11 +471,225 @@ class NewspaperSearcher:
             'Upgrade-Insecure-Requests': '1'
         })
         
-        response = session.get(search_url, params=params)
-        response.raise_for_status()
+        # Start with page 1 to get initial results and pagination info
+        all_results = []
+        page = 1
+        max_pages = 50  # Safety limit to prevent infinite loops
+        search_url = f"{self.base_url}/search"
         
-        # Parse results using the actual HTML structure
-        soup = BeautifulSoup(response.content, 'html.parser')
+        # First, get the initial search page to extract pagination parameters
+        initial_response = session.get(search_url, params=base_params)
+        initial_response.raise_for_status()
+        initial_soup = BeautifulSoup(initial_response.content, 'html.parser')
+        
+        # Extract pagination parameters from the initial page
+        pagination_info = self.extract_pagination_info(initial_soup)
+        if not pagination_info:
+            # Fall back to single page search
+            print("❌ Could not extract pagination info, falling back to single page")
+            page_results, _ = self.parse_search_results(initial_response.content)
+            return page_results
+        
+        total_results = pagination_info.get('total_results', 0)
+        total_pages = pagination_info.get('total_pages', 1)
+        qstr = pagination_info.get('qstr', '')
+        rurl = pagination_info.get('rurl', '')
+        
+        print(f"✅ Detected {total_results} total results across {total_pages} pages")
+        max_pages = min(total_pages, max_pages)  # Use detected page count
+        
+        # Now use the correct AJAX endpoint for pagination
+        ajax_url = f"{self.base_url}/SearchResults/SearchAsync"
+        
+        while page <= max_pages:
+            try:
+                self.update_status(f"Searching page {page} of {max_pages}...")
+                
+                if page == 1:
+                    # For first page, use results we already have
+                    page_results, _ = self.parse_search_results(initial_response.content)
+                else:
+                    # For subsequent pages, use AJAX endpoint
+                    timestamp = int(time.time() * 1000)  # Current timestamp in milliseconds
+                    
+                    ajax_params = {
+                        'Qstr': qstr,
+                        'RUrl': rurl,
+                        'Currentpagenumber': page,
+                        'resultCount': total_results,
+                        '_': timestamp
+                    }
+                    
+                    response = session.get(ajax_url, params=ajax_params)
+                    response.raise_for_status()
+                    
+                    # Parse AJAX response - it's JSON containing HTML string
+                    try:
+                        json_response = response.json()
+                        
+                        # The JSON response is a string containing HTML
+                        if isinstance(json_response, str):
+                            html_content = json_response
+                        else:
+                            # If it's a dict, look for common keys
+                            html_content = json_response.get('html', '') or json_response.get('content', '') or str(json_response)
+                        
+                        # Parse the HTML content from JSON
+                        page_results, _ = self.parse_search_results(html_content.encode('utf-8'))
+                        
+                    except (json.JSONDecodeError, TypeError) as e:
+                        print(f"   ❌ Failed to parse JSON response: {e}")
+                        # Fall back to treating as HTML
+                        page_results, _ = self.parse_search_results(response.content)
+                
+                if not page_results:
+                    print(f"No results found on page {page}, stopping")
+                    break
+                
+                # Remove duplicates by URL before adding to results
+                new_results = []
+                existing_urls = set(result['url'] for result in all_results)
+                
+                for result in page_results:
+                    if result['url'] not in existing_urls:
+                        new_results.append(result)
+                        existing_urls.add(result['url'])
+                
+                all_results.extend(new_results)
+                print(f"Page {page}: Found {len(page_results)} results, {len(new_results)} new unique results")
+                
+                page += 1
+                
+                # Small delay to be respectful to the server
+                time.sleep(0.5)
+                
+            except Exception as e:
+                print(f"Error retrieving page {page}: {e}")
+                # If we're on page 1, re-raise the error
+                if page == 1:
+                    raise
+                # For subsequent pages, just stop pagination
+                break
+        
+        self.update_status(f"Found {len(all_results)} total results across {page-1} pages")
+        return all_results
+    
+    def extract_pagination_info(self, soup):
+        """Extract pagination parameters from the initial search page"""
+        try:
+            # Look for hidden form fields that contain pagination info
+            total_results_elem = soup.find('input', {'name': 'BrowseResultCount'})
+            total_pages_elem = soup.find('input', {'name': 'BrowseTotalPageNumber'})
+            
+            # Get the total results and pages
+            total_results = 0
+            total_pages = 1
+            
+            if total_results_elem and total_results_elem.get('value'):
+                try:
+                    total_results = int(total_results_elem.get('value'))
+                except ValueError:
+                    pass
+            
+            if total_pages_elem and total_pages_elem.get('value'):
+                try:
+                    total_pages = int(total_pages_elem.get('value'))
+                except ValueError:
+                    pass
+            
+            # If we didn't find the hidden fields, return None to fall back to single page
+            if total_results == 0:
+                return None
+            
+            # Extract current search URL to build Qstr and RUrl
+            current_url = soup.find('input', {'name': 'searchModels.Url'})
+            state_elem = soup.find('input', {'name': 'Location.StateId'})
+            
+            if current_url and current_url.get('value'):
+                full_url = current_url.get('value')
+                
+                # Extract query string from URL
+                from urllib.parse import urlparse, parse_qs
+                parsed = urlparse(full_url)
+                query_params = parse_qs(parsed.query)
+                
+                state_id = "2071"  # Default for Massachusetts
+                if state_elem and state_elem.get('value'):
+                    state_id = state_elem.get('value')
+                
+                # Build parameters to match the working test script format
+                search_term = query_params.get('e', [''])[0]
+                date_range = query_params.get('d', [''])[0]
+                
+                # Build Qstr exactly like the working test script
+                qstr = f"st={state_id}&i=f&d={date_range.replace('/', '%2f')}&bcn=1&e={search_term.replace(' ', '+')}&m=between&ord=e1"
+                
+                # Build RUrl exactly like the working test script  
+                rurl = f"/search?st={state_id}&i=f&d={date_range}&bcn=1&e={search_term.replace(' ', '%20')}&m=between&ord=e1"
+                
+                return {
+                    'total_results': total_results,
+                    'total_pages': total_pages,
+                    'qstr': qstr,
+                    'rurl': rurl
+                }
+            
+            return None
+            
+        except Exception as e:
+            print(f"   ❌ Error extracting pagination info: {e}")
+            import traceback
+            traceback.print_exc()
+            return None
+    
+    def detect_total_pages(self, soup):
+        """Detect total number of pages from pagination controls"""
+        try:
+            # Look for pagination controls - numbered page links
+            page_links = soup.find_all('a', href=True)
+            max_page = 1
+            
+            for link in page_links:
+                href = link.get('href', '')
+                text = link.get_text(strip=True)
+                
+                # Check if this looks like a page number link
+                if text.isdigit():
+                    try:
+                        page_num = int(text)
+                        max_page = max(max_page, page_num)
+                    except ValueError:
+                        continue
+                
+                # Also check href for page parameters
+                if 'page=' in href or 'p=' in href:
+                    page_match = re.search(r'(?:page|p)=(\d+)', href)
+                    if page_match:
+                        try:
+                            page_num = int(page_match.group(1))
+                            max_page = max(max_page, page_num)
+                        except ValueError:
+                            continue
+            
+            # Look for "of X pages" or similar text
+            page_info_text = soup.get_text()
+            page_info_match = re.search(r'(?:page\s+\d+\s+of\s+(\d+)|(\d+)\s+pages?)', page_info_text, re.IGNORECASE)
+            if page_info_match:
+                try:
+                    total_from_text = int(page_info_match.group(1) or page_info_match.group(2))
+                    max_page = max(max_page, total_from_text)
+                except (ValueError, TypeError):
+                    pass
+            
+            return max_page if max_page > 1 else None
+            
+        except Exception as e:
+            print(f"Error detecting total pages: {e}")
+            return None
+    
+    def parse_search_results(self, html_content):
+        """Parse search results from HTML content, returning (results, total_pages)"""
+        soup = BeautifulSoup(html_content, 'html.parser')
         results = []
         
         # Check for results in the hidden input field (website uses JavaScript to load results)
@@ -493,6 +706,9 @@ class NewspaperSearcher:
         else:
             # Fallback: Look for search result panels directly in the page
             result_panels = soup.find_all('div', class_='searchResultPanel')
+        
+        # Try to detect total pages from pagination info
+        total_pages = self.detect_total_pages(soup)
         
         for panel in result_panels:
             try:
@@ -596,7 +812,7 @@ class NewspaperSearcher:
                     print(f"Error parsing list item: {e}")
                     continue
         
-        return results
+        return results, total_pages
     
     def parse_date_text(self, date_text):
         """Parse date text into standard format"""
@@ -822,22 +1038,14 @@ class NewspaperSearcher:
     
     def generate_filename(self, result, index):
         """Generate filename with index for uniqueness"""
-        # Use index as primary identifier and add descriptive information
-        
         # Format date for filename
         date_str = result['date'] if result['date'] != "unknown" else "undated"
         
-        # Clean title for readability
-        clean_title = re.sub(r'[^\w\s-]', '', result['title']).strip()
-        clean_title = re.sub(r'[-\s]+', '_', clean_title)[:30]  # Limit length
-        if not clean_title:
-            clean_title = "newspaper"
-        
         # Page number from the newspaper
-        page_info = f"page{result['page']}" if result['page'] != "1" else "page1"
+        page_num = result['page'] if result['page'] else "1"
         
-        # Create filename: index_date_title_page.pdf
-        filename = f"{index:03d}_{date_str}_{clean_title}_{page_info}.pdf"
+        # Create filename: {date} {id} pg {page_num} NDN.pdf
+        filename = f"{date_str} {index:03d} pg {page_num} NDN.pdf"
         
         # Remove any remaining invalid characters
         filename = re.sub(r'[<>:"/\\|?*]', '_', filename)
