@@ -30,11 +30,14 @@ source venv_homebrew/bin/activate && python newspaper_searcher.py
 
 **Install dependencies:**
 ```bash
+source venv_homebrew/bin/activate 
 pip install -r requirements.txt
 ```
 
 **Package for distribution:**
 ```bash
+source venv_homebrew/bin/activate 
+rm -rf dist build # must be done before building or it will fail
 python build_app.py  # Recommended - uses proper spec file
 # OR manually:
 pyinstaller --windowed --onedir --icon=icon.ico --add-data "icon.png:." --name "Newspaper Searcher" newspaper_searcher.py -y
@@ -42,7 +45,7 @@ pyinstaller --windowed --onedir --icon=icon.ico --add-data "icon.png:." --name "
 
 **Clean build artifacts:**
 ```bash
-rm -rf dist build *.spec
+rm -rf dist build
 ```
 
 **Test search functionality:**

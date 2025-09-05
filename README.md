@@ -1,26 +1,42 @@
 # Newburyport Newspaper Archive Searcher
 
-A desktop application for searching and downloading historical newspaper PDFs from the Newburyport Public Library's digital archive.
+A desktop GUI application for searching and downloading historical newspaper PDFs from the [Newburyport Public Library's digital archive](https://newburyport.advantage-preservation.com/). Built with Python and Tkinter.
+
+![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ## Features
 
-- **Easy Search Interface**: Simple GUI with search term and date range inputs
-- **Batch Downloads**: Find and download multiple newspaper pages at once
-- **Configurable Settings**: Customize download directory and file naming patterns
-- **Progress Tracking**: Visual progress bar and status updates
-- **Self-Contained**: No installation required - just run the app
+- **Easy Search Interface**: Simple GUI with search term and date range inputs using calendar widgets
+- **Multi-page Search**: Automatically handles pagination to find results across multiple pages
+- **Batch Downloads**: Find and download multiple newspaper pages at once with progress tracking
+- **Smart File Naming**: Configurable naming patterns with date, search term, and page variables
+- **Download Management**: Visual progress indicators and organized folder structure
+- **Search History**: Dropdown with last 10 searches for quick re-use
+- **Cross-Platform**: Works on macOS, Windows, and Linux
 
-## System Requirements
+## Screenshots
 
-- macOS 10.12 or later
-- Internet connection for downloading newspapers
+*GUI interface with search fields, results preview, and download progress*
 
-## Quick Start
+## Installation
 
-1. **Download** the application ZIP file
-2. **Extract** the ZIP file
-3. **Drag** the `Newspaper Searcher.app` to your Applications folder
-4. **Launch** the app from Applications or Launchpad
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/yourusername/ndn_search.git
+   cd ndn_search
+   ```
+
+2. **Install Python dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the application**:
+   ```bash
+   python newspaper_searcher.py
+   ```
 
 ## How to Use
 
@@ -69,31 +85,61 @@ Settings are stored in a `config.json` file next to the application.
 - Check available disk space
 - Try a different download directory
 
-## Building from Source
+## Building Executable
 
-If you want to modify or build the application yourself:
+To create a standalone executable:
 
-1. **Install Python 3.8+**
-2. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. **Run the application**:
-   ```bash
-   python newspaper_searcher.py
-   ```
-4. **Build standalone app**:
-   ```bash
-   pyinstaller --onedir --windowed --name "Newspaper Searcher" newspaper_searcher.py
-   ```
+```bash
+python build_app.py
+```
+
+This will create a packaged application in the `dist/` directory. See `build_app.py` for detailed build instructions and platform-specific notes.
+
+## Configuration
+
+The app automatically saves your preferences:
+- **Download directory**: Where to save PDF files
+- **File naming pattern**: How to name downloaded files  
+- **Search history**: Last 10 searches for quick access
+
+Settings are stored in:
+- **Development**: `config.json` in project directory
+- **Packaged app**: `~/.newspaper_searcher_config.json` in user's home directory
+
+## Development
+
+### Project Structure
+```
+ndn_search/
+├── newspaper_searcher.py    # Main application
+├── build_app.py            # Build script for creating executables
+├── requirements.txt        # Python dependencies
+├── tests/                  # Test scripts
+├── debug/                  # Debug utilities
+└── README.md              # This file
+```
+
+### Running Tests
+```bash
+python test_debug_search.py      # Full GUI test
+python test_fixed_pagination.py  # API pagination test
+```
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ## Support
 
-For issues or questions, please check:
-- This README file for common solutions
-- The newspaper archive website: https://newburyport.advantage-preservation.com/
+- **Issues**: [GitHub Issues](../../issues)
+- **Discussions**: [GitHub Discussions](../../discussions)
+- **Source Archive**: [Newburyport Public Library](https://newburyport.advantage-preservation.com/)
 
-## Privacy
+## Privacy & Data
 
 This application:
 - Does not collect or transmit personal information
@@ -103,4 +149,6 @@ This application:
 
 ## License
 
-This software is provided as-is for personal use. The newspaper content accessed through this application remains the property of the respective publishers and the Newburyport Public Library.
+MIT License - see [LICENSE](LICENSE) file for details.
+
+The newspaper content accessed through this application remains the property of the respective publishers and the Newburyport Public Library.
